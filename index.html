@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>web the band</title>
+        <!-- dùng để thanh đổi hình ảnh trên tap tìm kiếm -->
+        <link rel='shortcut icon' href='https://scontent.fhan4-3.fna.fbcdn.net/v/t39.30808-6/328054550_595184321952116_5274519264391998625_n.jpg?stp=cp6_dst-jpg&_nc_cat=103&cb=99be929b-59f725be&ccb=1-7&_nc_sid=e3f864&_nc_ohc=Hctuo9kNa84AX-undsH&_nc_ht=scontent.fhan4-3.fna&oh=00_AfCB30pbmeGOz21mkmszaNiUDDkz6Xb8GvAK9BlodGYPZw&oe=64B3B699' type='image/x-icon'>
+        <link rel="stylesheet" href="./assets/css/style.css">
+        <link rel="stylesheet" href="./assets/css/responsive.css">
+
+        <link rel="stylesheet" href="./assets/fonts/themify-icons/themify-icons.css">
+    </head>
+    <body>
+        <div id="main">
+            <div id="header">
+                <!-- start nav -->
+                <ul id="nav">
+                    <li><a href="#">Home</a></li>   <!-- đặt vài thẻ a các id và đặt vào các class của từng hần các id để khi ta click vào thẻ nó sex nhảy xuống trag đó-->
+                    <li><a href="#band">Band</a></li>
+                    <li><a href="#tour">Tour</a></li>
+                    <li><a href="#contact">contact</a></li>
+                    <li>
+                        <a href="#">
+                            More
+                            <i class="nav-arrow-down ti-angle-down"></i>
+                        </a>
+                        <ul class="subnav">
+                            <li><a href="#">Merchandise</a></li>
+                            <li><a href="#">Extras</a></li>
+                            <li><a href="#">Media</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                    <!-- end nav -->
+                    <!-- begin:search button -->
+                    <div class="search-btn">
+                        <i class="search-icon ti-search"></i>
+                    </div>
+
+                    <div id="mobile-menu" class="menu-mobile-btn">
+                        <i class="menu-icon ti-menu"></i>
+                    </div>
+                    <!-- end:search button -->
+
+        
+            </div>
+
+            <div id="slider" style="height:400px">
+                <div  class="text-content">
+                    <h2 class="text-heading">Chicago</h2>
+                    <div class="text-description">Thank you,Chicago-A night we won't forget.</div>
+                 </div>
+            <!--content section-->
+            <div id="content">
+                <div id="band"  class="content-section"> <!--id band-->
+                    <h2 class="section-heading">THE BAND</h2>
+                    <p class="section-subheading">We love music</p>
+                    <p class="about-text">We have created a fictional band website. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <div class="member-list">
+                        <div class="member-item">
+                            <p class="member-name">Name</p>
+                            <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="" class="memberimg">
+                        </div>
+                        <div class="member-item">
+                            <p class="member-name">Name</p>
+                            <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="" class="memberimg">
+                        </div>
+                        <div class="member-item">
+                            <p class="member-name">Name</p>
+                            <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="" class="memberimg">
+                        </div>
+                        <div class="clear"></div>
+                    </div>
+                </div>
+                <!--tour section-->
+                <div id="tour" class="tour-section">  <!--id tour-->
+                    <div class="content-section">
+                        <h2 class="section-heading text-white">TOUR DATES</h2>
+                        <p class="section-subheading text-white">Remember to book your tickets!</p>
+                         <ul class="tickets-list ">
+                            <li>September  <span class="sold-out">Sold out</span></li>
+                            <li>October  <span class="sold-out">Sold out</li>
+                            <li>November  <span class="qantity">3</span></li>
+                         </ul>
+                        <div class="places-list">
+                            <div class="place-item s-item mt-16" >
+                                <img src="https://www.w3schools.com/w3images/newyork.jpg" alt="" class="place-img">
+                                <div class="place-body">
+                                    <h3 class="place-heading">New York</h3>
+                                    <p class="place-time">Fri 27 Nov 2016</p>
+                                    <p class="place-desc">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                                    <button  class="place-nut js-buy-ticket">Buy Tickets</button>
+                                </div>
+                            </div>
+
+                            <div class="place-item s-item mt-16" >
+                                <img src="https://www.w3schools.com/w3images/paris.jpg" alt="" class="place-img">
+                                <div class="place-body">
+                                    <h3 class="place-heading">Paris</h3>
+                                    <p class="place-time">Sat 28 Nov 2016</p>
+                                    <p class="place-desc">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                                    <button  class="place-nut js-buy-ticket">Buy Tickets</button>
+                                </div>
+                            </div>
+
+                            <div class="place-item s-item mt-16" >
+                                <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="" class="place-img">
+                                <div class="place-body">
+                                    <h3 class="place-heading">San Francisco</h3>
+                                    <p class="place-time">Sun 29 Nov 2016</p>
+                                    <p class="place-desc">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                                    <button  class="place-nut js-buy-ticket">Buy Tickets</button>
+                                </div>
+                            </div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                </div>
+
+               <!--contact-section-->
+
+                <div id="contact" class="content-section">   <!--id contact-->
+                    <h2 class="section-heading">CONTACT</h2>
+                    <p class="section-subheading">Fan? Drop a note!</p>
+                    <div class="information s-item">
+                        <label for="" class="information-address">
+                            <i class="ti-location-pin"></i>
+                             Chicago, US
+                         </label>
+                         <label for="" class="information-phone">
+                             <i class="ti-mobile"></i>
+                             Phone: +00 151515
+                        </label>
+                        
+                        <label for="" class="information-email">
+                           <i class="ti-email"></i>
+                           Email: mail@mail.com
+                        </label>
+
+                    </div>
+                    <div class="nhap s-item">
+                        <div class="text-1  s-item">
+                            <input type="text" class="text-name" placeholder="Name" required>
+                            <input type="email" class="text-email" placeholder="Email" required>
+                        </div>
+                        <div class="child-text">
+                        <input type="text" class="text-message" placeholder="Message" required>
+                        </div>
+                        <div class="clear  s-item"></div>
+                        <button class="nhap-send  s-item"  >SEND</button>   <!-- tạo các nút  ta nên dùng thẻ button -->
+                    </div>
+                    
+                    
+                </div>
+            </div>
+            <div id="footer">
+                <img src="https://www.w3schools.com/w3images/map.jpg"alt="">
+            </div>
+            <div class="brad">
+                <div class="brad-child">
+                    <a href=""><i class="ti-facebook"></i></a>
+                    <a href=""><i class="ti-instagram"></i></a>
+                    <a href=""><i class="ti-github"></i></a>
+                    <a href=""><i class="ti-pinterest"></i></a>
+                    <a href=""><i class="ti-twitter-alt"></i></a>
+                    <a href=""><i class="ti-linkedin"></i></a>
+                </div>
+                <p class="copyright">Powered by <a href="">w3.css</a></p>
+                
+            </div>
+        </div>
+    
+        <!--  ====================================================start dùng để tạo ô khi thao tacs =============================================-->
+        <div class="modal js-modal open" >  <!-- thêm chữ js-modal để gọi tên trong java scrpit-->
+            <div class="modal-container js-modal-container">
+                <div class="modal-close js-modal-close">
+                    <i class="ti-close"></i>
+                </div>
+
+                <header class="modal-header">
+                    <i class="ti-bag" style="line-height: 4;"></i>
+                    Tickets
+                </header>
+
+                <div  class="modal-body">
+                    <label for="" class="modal-label">      <!-- nhãn nôir bật -->
+                        <i class="ti-shopping-cart"></i>
+                        Tickets, $15 per person
+                    </label>
+                    <input type="text" class="modal-input" placeholder="How many?"> <!--  tạo ô dùng để nhập   placeholder : dùng để tảo dòng chữ chìm bên trong khung nhập-->
+
+                    <label for="" class="modal-label">      <!-- nhãn nôir bật -->
+                        <i class="ti-user"></i>
+                        Send To
+                    </label>
+                    <input type="email" class="modal-input" placeholder="Enter email">
+                    <button id="buy-tickets"> <!--tạo nút mua  -->
+                        pay
+                        <i class="ti-check"></i>
+                    </button>
+                </div>
+                <div class="modal-footer">
+                    <p class="modal-help">Need <a href="">help?</a></p>
+                </div>
+            </div>
+        </div>
+        <!--   =========== phần java script để tạo click nút lose và 3 nút buytickes-->
+        <script>
+            //Đoạn mã JavaScript trên đang sử dụng phương thức querySelectorAll để lấy tất cả các phần tử trên trang web có lớp CSS là "js-buy-ticket" và lưu chúng vào biến buyBtns.
+            const buyBtns = document.querySelectorAll('.js-buy-ticket');
+            const modal = document.querySelector('.js-modal');
+            const modalContainer = document.querySelector('.js-modal-container') /* dùng để khi ta click vào modal không bị mất đi còn khi click ra bên ngoài modal sẽ bị mất*/
+            const modalClose = document.querySelector('.js-modal-close');
+            // hàm hiển thi modal mua vé(thêm class open vào modal)
+            function showBuyTickets() {
+                modal.classList.add('open');
+            }
+            //hàm ẩn modal mua vé (gỡ bỏ class open của modal)
+            function hideBuyTickets() {
+              modal.classList.remove('open');
+            }
+            // lặp qua từng thẻ button và nghe hành vi click
+            for (const buyBtn of buyBtns) {
+                buyBtn.addEventListener('click', showBuyTickets);
+            }
+               modalClose.addEventListener('click', hideBuyTickets);
+
+             // Ẩn modal khi trang web được tải
+             modal.classList.remove('open');
+
+             modal.addEventListener('click', hideBuyTickets);   <!--dùng để ẩn modal khi ta click ra bên ngoài-->
+             
+             modalContainer.addEventListener('click',function(event){   <!--dùng để không ẩn khi ta click vào modal -->
+                 event.stopPropagation();
+             })
+        </script>
+         <!-- kết thúc lưu ý bên css ta dùng .modal là display:none để ẩn và tại .modal.open là display:flex để bật khi chạm   -->
+         
+        <!-- jvs dùng để tạo tác dụng đóng mở  của nút ti-menu -->
+         <script>
+            var header = document.getElementById('header');
+            var mobileMenu = document.getElementById('mobile-menu')
+            var headerHeight = header.clientHeight;
+            console.log(header);
+            console.log(mobileMenu);
+            mobileMenu.onclick = function(){
+                var isClosed = header.clientHeight === 46   /* dùng để so sánh*/
+                if(isClosed){
+                    header.style.height = 'auto';
+                }else{
+                    header.style.height = null;
+                }
+            }
+         
+            // tụ động đóng khi chọn menu
+            var menuItems = document.querySelectorAll('#nav li a[href*="#"]');
+            console.log(menuItem);
+            for(var i=0; i < menuItems.length; i++){
+                var menuItem = menuItems[i];
+                menuItem.onclick = function(){
+                    var isParentMenu = this.nextElementSibling && menuItem.nextElementSibling.classList.contains('subnav');
+
+                    if(!isParentMenu){
+                        header.style.height = null;
+                    }else{
+                        event.preventDefault();  /* bỏ hành vi mặc định*/
+                    }
+                }
+            }
+ 
+
+         </script>
+    </body>
+</html>
+
+

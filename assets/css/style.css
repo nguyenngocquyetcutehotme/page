@@ -1,0 +1,455 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family:Helvetica;
+    scroll-behavior: smooth; /* dùng để khi click vào band tour contact co thể trôi xuống tạo hiệu ứng*/
+}
+.clear{
+    clear:both; /* dùng một thẻ class=clear trống để thẻ cha ôm được thẻ con khi dùng float left*/
+}
+.text-white{
+    color:#fff !important;  /* importan co độ ưu tiên mạnh nhất nếu cần chữ nào thêm màu trắng thì chỉ cần viết text width*/
+}
+
+/* 1.từ ngời vào trong
+   2. từ trên xuống 
+   3.tổng quan đến tri tiết 
+ */
+/* 1. vị trí
+   2. kích thước 
+   3.màu sắc 
+   4.kiểu dáng(kiểu chữ ,hình tròn ,hình vuông) */
+#main{
+  
+}
+#header{
+ height:46px;
+ background:#000;
+ position:fixed; /* dùng để kéo di trang xuống mà thanh header không bị mất đi*/
+ left:0;
+ right:0;
+ top:0;
+ z-index: 1; /* dùng để cho ảnh nó nằm ở bên dưới header*/
+
+
+  /* để ẩn thằng con và trong thằng cha*/
+
+}
+#nav{
+   display:inline-block;
+/* dùng để ngắt thằng con để tư icon tim kiểm lên trên */
+}
+
+#nav li{
+    position: relative;
+    display:inline-block; 
+    /* dùng để đưa các chữ lên cùng một hàng*/
+}
+#nav > li > a{
+   color:#fff;
+   text-transform: uppercase;
+}
+#nav li a{
+    text-decoration: none; /* dùng để bỏ gạch chân */
+    line-height:46px;   /* căn giữa các chữ  */
+    padding:0px 24px 0px 24px;
+    display:inline-block; /* dùng để xác định cho cái higlight kho chỏ con chuột vào*/ 
+      
+}
+#nav li:hover .subnav { /* DÙNG ĐỂ HIỆN MORE KHO CHỎ CON CHUỘT VÀO*/
+    display:block;
+}
+#nav > li:hover > a,#nav .subnav li:hover a{   /* dùng để trỏ chuột vào hiện ra cái nền đằng sau*/
+    color:#000;
+    background-color:#ccc;
+}
+
+
+#nav .subnav{
+    display: none; /* ẩn các hàng khi chưa cần */
+    position:absolute;
+    top:100%;
+    left:0;
+    background-color:#fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    
+}
+
+#nav .nav-arrow-down{
+    font-size:14px;
+}
+#nav .subnav a{
+    color:#000;
+    padding:0 12px;
+}
+
+/* start mobile*/
+#header .menu-mobile-btn{
+    position:absolute;
+    top:0;
+    right:0;
+    display:none;
+}
+#header .menu-mobile-btn,
+#header .search-btn{
+    float:right;
+    cursor:pointer;  /* hiện ra hình bàn tay khi chỏ con chuột vào*/
+}
+#header .search-btn:hover{
+    background-color:#f44336;
+}
+#header .menu-mobile-btn:hover {
+    background-color: #ccc;
+}
+#header .menu-mobile-btn:hover .menu-icon{
+    color:#000;
+}
+#header .menu-icon,
+#header .search-icon{
+    color:#fff;
+    font-size:20px;
+    line-height:50px;
+    padding:0px 20px 0px 20px;
+}
+/* mobile end */
+
+#slider{
+    position:relative;
+    margin-top:46px;
+    padding-top:50%; /* 50% chiều ngang của chính nó khi phóng to thu nhỏ */
+    background:url('https://www.w3schools.com/w3images/chicago.jpg')  ;
+    background-repeat: no-repeat;/* dùng để không lặp lại ảnh */
+    background-size:cover; 
+  }
+  #slider .text-content{
+    position:absolute;
+    bottom:47px;
+    color:#ccc;
+    left:50%;    /* căng giữa   */
+    transform:translate(-50%);
+    text-align: center; /* dùng để căn giữ nội dung trong thẻ chứa nó vd như đưa chicago ra giữa */
+
+  }
+  #slider .text-heading{
+   
+
+  }
+  #slider .text-description{
+    font-size: 15px;
+    margin-top: 25px;
+    text-shadow: 0 0 1px #000;
+
+  }
+#content{
+}
+#content .content-section{
+    width:800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding:46px 0px ; 
+}
+#content .section-heading{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: 4px; /* dùng để có khoảng cách của các chữ THE BAND*/
+    font-family :"Segoe UI", Arial, sans-serif;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+#content .section-subheading{
+    text-align: center;
+    font-size: 15px;;
+    font-family:Lato, sans-serif;
+    font-style: italic; /* dùng để làm chữ We love music nghiêng */
+    margin-top: 10px;
+    margin-bottom: 25px;
+      
+}
+#content .about-text{
+    font-size: 15px;
+    text-align: justify;  /* dùng để căn đều hai bên của văn bản */
+    line-height: 22.5px;
+}
+#content .member-list{
+    margin-top:48px;
+}
+#content .member-item{
+    float:left; /* dùng để đưa các ảnh thành hàng ngang */
+    width:calc(100%/3); /* dùng để căn cho độ dài cả 3 ảnh =100%*/
+    text-align: center;
+}
+#content .member-name{
+    
+    font-size: 15px;
+}
+#content .memberimg{
+    width:154px;
+    margin-top:15px;
+    border-radius:4px;/* dùng để bo góc ảnh */
+}
+.tour-section{
+    background-color: #000;
+    padding:32px;
+}
+.tickets-list{
+    background:#fff;
+    margin-top:40px;
+    list-style: none; /* dùng để thay đổi ký tự đầu các dòng*/
+}
+.tickets-list li{
+    font-size:15px;
+    padding: 8px 15px;
+    border-bottom: 1px solid #ddd; /* có gạch phân chia giữa các dòng*/
+    color:#757575
+
+
+}
+.tickets-list .sold-out{
+    background-color: #f44336;
+    color:#fff;
+    padding: 3px;
+    margin-left: 12px;
+}
+.tickets-list .qantity{ 
+    background: #000;
+    float: right;
+    width: 24px;
+    color: #fff;
+    border-radius: 50%;  /* tạo hình background 50% là hình tròn kèm theo đó là chiều cao và chiều rộng */
+    height: 24px;
+    text-align: center; /* căn giữa theo chiều ngang từ trai qua phai */
+    line-height: 24px;/* căn giữ theo chiều dọc từ trên xuống*/
+    margin-top: -3px;
+}
+.places-list{
+    margin-left: -8px;
+    margin-right: -8px;
+    margin-top:16px;
+}
+.place-item{
+    float:left;
+    margin-top: 32px;
+   width:calc(100%/3);
+   padding:0px 8px;
+   
+   
+}
+.place-img{
+   width:100%;
+}
+.place-img:hover{   /* dùng để đổi màu khi ta di con chuột vào */  
+    opacity: 0.6;
+}
+.place-body{
+    background: #fff;
+    margin-top: -4px;
+    font-family: "Lato", sans-serif;
+    padding:16px;
+    font-size:15px;
+    padding: 24px;
+}
+.place-heading{
+    font-weight: bolder;
+    font-size:15px;
+}
+.place-time{
+    margin-top: 15px;
+
+}
+.place-desc{
+    margin-top: 15px;
+    margin-bottom: 27px;
+}
+.place-nut{
+    color: #fff;
+    background: #000;
+    padding: 11px 16px;
+    text-decoration: none;
+}
+.place-nut:hover{
+    color:#000;
+    background:#ccc;
+}
+
+#footer{
+}
+/*========================dùng để tạo một cái background khi ta thao tác */
+.modal{     
+    /* tạo lớp màng khi ta click vào tap chọn*/
+    position: fixed; 
+    top:0;
+    right:0;
+    bottom:0;
+    left:0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display:none;
+}
+
+.modal-container{
+    background: #fff;
+    width:900px;
+    min-height: 200px;
+    max-width: calc(100%-32px);
+    animation: modalFadeIn ease 0.4s;     /* chuyển động nhanh chậm*/
+}
+.modal-header{
+    background: #009688;
+    height: 130px;
+    font-size: 30px;
+    color: #fff;
+
+}
+
+.ti-bag{ /*==========================chú ý============*/
+    line-height: 4px;
+    
+    margin-left: 384px
+}
+
+.modal-close{
+    position: absolute;
+    padding: 12px;
+    margin-left: 861px;
+    color:#fff;
+}
+.modal-close:hover{
+    background:#ddd;
+    color:#000;
+
+}
+.modal-body{
+    padding:16px;
+}
+.modal-label{
+    display:block; /* dùng để ngắt hàng Thành cột  còn display:inline-block là nằm trên cùng một hàng  */
+    font-weight: bold;
+    font-size: 15px;
+     
+}
+.modal-input{
+    border:1px solid #ccc;
+    width:100%;
+    padding:10px;
+    font-size:15px;
+    margin-top: 15px;
+}
+label.modal-label {
+    margin-top: 15px;
+}
+button#buy-tickets {
+    margin-top: 15px;
+    width: 100%;
+    padding: 16px;
+    background: #009688;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+}
+button#buy-tickets:hover{
+    background:#ccc;
+}
+.modal-help {
+    float: right;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-right: 22px;
+}
+.modal-help a {
+    color: #2196F3;
+}
+.modal.open {
+    display:flex;
+}
+@keyframes modalFadeIn { /* dùng để tạo chuyển động cho modal*/
+    from{
+        opacity:0; /* lucs đầu mờ*/
+        transform: translateY(-140px);
+    }
+    to{
+        opacity:1; /* lúc sau rõ */
+        transform: translateY(0);
+    }
+}
+
+
+.information {
+    display: inline-grid;
+    font-size: 19px;
+    margin-top: 26px;
+}
+label.information-phone {
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+input.text-email {
+    padding: 8px;
+}
+input.text-name {
+    padding: 8px;
+    margin-bottom: 6px;
+}
+input.text-message {
+    width: 100%;
+    padding: 8px;
+}
+.nhap{
+    float: right;
+    margin-top: 18px
+}
+.content-section {
+    padding-top: 78px!important;
+    padding-bottom: 99px!important;
+}
+.nhap-send {
+    float: right;
+    margin-top: 20px;
+    background: #000;
+    padding: 10px;
+    color: #fff;
+    
+}
+.nhap-send:hover{
+   background:#ccc;
+   color:#000;
+}
+.information i{
+    width:30px;
+    display:inline-block;
+}
+img {
+    width: 100%;
+}
+.brad {
+    margin-top: -6px;
+    font-size: 24px;
+    line-height: 6;  /* căn giữ theo chiều dọc*/
+    text-align: -webkit-center; /* kết hợp để căn giữa theo chiều ngang */
+    padding-bottom: 26px;
+    color: #757575;
+}
+
+.copyright a{
+    color:#757575;
+}
+p.copyright{
+    font-size: 15px;
+    margin-top: -78px;
+}
+.brad .brad-child a{
+    text-decoration: none;
+    color:#757575;
+}
+.brad .brad-child a:hover{
+    color:rgba(0,0,0,0.4);
+}
+
+
+
+
